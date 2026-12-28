@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "playlists": [
+    {
+      "id": "albania_world_smart_mix",
+      "name": "Albania + World Smart Mix",
+      "url": "https://iptv-org.github.io/iptv/countries/al.m3u",
+      "extraUrls": [
+        "https://iptv-org.github.io/iptv/languages/sqi.m3u",
+        "https://iptv-org.github.io/iptv/countries/xk.m3u",
+        "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+      ],
+      "description": "Albania & Kosovo first + Free-TV World with auto backup mirrors",
+      "badge": "AL+ALL",
+      "isBuiltIn": true
+    },
+    {
+      "id": "albania_kosovo_all",
+      "name": "Albania & Kosovo All Public FTA",
+      "url": "https://iptv-org.github.io/iptv/countries/al.m3u",
+      "extraUrls": [
+        "https://iptv-org.github.io/iptv/languages/sqi.m3u",
+        "https://iptv-org.github.io/iptv/countries/xk.m3u"
+      ],
+      "description": "All public Albanian-language & Kosovo broadcasts merged",
+      "badge": "AL/XK",
+      "isBuiltIn": true
+    },
+    {
+      "id": "freetv_curated",
+      "name": "Free-TV Curated World",
+      "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+      "extraUrls": [],
+      "description": "High-reliability official free-to-air broadcasts worldwide",
+      "badge": "BEST",
+      "isBuiltIn": true
+    },
+    {
+      "id": "cat_news",
+      "name": "World News Live",
+      "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
+      "extraUrls": [],
+      "description": "24/7 public international news broadcasts",
+      "badge": "NEWS",
+      "isBuiltIn": true
+    },
+    {
+      "id": "cat_movies",
+      "name": "Movies & Cinema FTA",
+      "url": "https://iptv-org.github.io/iptv/categories/movies.m3u",
+      "extraUrls": [],
+      "description": "Free-to-air movie and cinema channels",
+      "badge": "MOVIES",
+      "isBuiltIn": true
+    },
+    {
+      "id": "cat_sports",
+      "name": "Sports Free-to-Air",
+      "url": "https://iptv-org.github.io/iptv/categories/sports.m3u",
+      "extraUrls": [],
+      "description": "Publicly broadcast sports channels",
+      "badge": "SPORTS",
+      "isBuiltIn": true
+    },
+    {
+      "id": "cat_music",
+      "name": "Music & Radio TV",
+      "url": "https://iptv-org.github.io/iptv/categories/music.m3u",
+      "extraUrls": [],
+      "description": "Live music video and concert channels",
+      "badge": "MUSIC",
+      "isBuiltIn": true
+    },
+    {
+      "id": "cat_documentary",
+      "name": "Documentary & Science",
+      "url": "https://iptv-org.github.io/iptv/categories/documentary.m3u",
+      "extraUrls": [],
+      "description": "Public documentary, nature, and science channels",
+      "badge": "DOCS",
+      "isBuiltIn": true
+    },
+    {
+      "id": "cat_kids",
+      "name": "Kids & Family",
+      "url": "https://iptv-org.github.io/iptv/categories/kids.m3u",
+      "extraUrls": [],
+      "description": "Family-friendly cartoons and educational TV",
+      "badge": "KIDS",
+      "isBuiltIn": true
+    },
+    {
+      "id": "usa_fta",
+      "name": "United States FTA",
+      "url": "https://iptv-org.github.io/iptv/countries/us.m3u",
+      "extraUrls": [],
+      "description": "Publicly available US broadcasts",
+      "badge": "US",
+      "isBuiltIn": true
+    },
+    {
+      "id": "uk_fta",
+      "name": "United Kingdom FTA",
+      "url": "https://iptv-org.github.io/iptv/countries/uk.m3u",
+      "extraUrls": [],
+      "description": "Publicly available UK channels",
+      "badge": "UK",
+      "isBuiltIn": true
+    },
+    {
+      "id": "germany_fta",
+      "name": "Germany FTA",
+      "url": "https://iptv-org.github.io/iptv/countries/de.m3u",
+      "extraUrls": [],
+      "description": "Publicly available German broadcasts",
+      "badge": "DE",
+      "isBuiltIn": true
+    },
+    {
+      "id": "italy_fta",
+      "name": "Italy FTA",
+      "url": "https://iptv-org.github.io/iptv/countries/it.m3u",
+      "extraUrls": [],
+      "description": "Publicly available Italian broadcasts",
+      "badge": "IT",
+      "isBuiltIn": true
+    }
+  ]
+}
