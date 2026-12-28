@@ -1,29 +1,24 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "playlists": [
     {
       "id": "albania_world_smart_mix",
-      "name": "Albania + World Smart Mix",
-      "url": "https://iptv-org.github.io/iptv/countries/al.m3u",
+      "name": "Albania Verified + World FTA",
+      "url": "https://raw.githubusercontent.com/chessines1806-cmd/streamflow-tv/main/albania_verified.m3u",
       "extraUrls": [
-        "https://iptv-org.github.io/iptv/languages/sqi.m3u",
-        "https://iptv-org.github.io/iptv/countries/xk.m3u",
         "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
       ],
-      "description": "Albania & Kosovo first + Free-TV World with auto backup mirrors",
+      "description": "Deep-verified working Albania & Kosovo channels first + Free-TV World",
       "badge": "AL+ALL",
       "isBuiltIn": true
     },
     {
-      "id": "albania_kosovo_all",
-      "name": "Albania & Kosovo All Public FTA",
-      "url": "https://iptv-org.github.io/iptv/countries/al.m3u",
-      "extraUrls": [
-        "https://iptv-org.github.io/iptv/languages/sqi.m3u",
-        "https://iptv-org.github.io/iptv/countries/xk.m3u"
-      ],
-      "description": "All public Albanian-language & Kosovo broadcasts merged",
-      "badge": "AL/XK",
+      "id": "albania_verified_only",
+      "name": "Albania & Kosovo Verified Live",
+      "url": "https://raw.githubusercontent.com/chessines1806-cmd/streamflow-tv/main/albania_verified.m3u",
+      "extraUrls": [],
+      "description": "Only deep-verified working Albanian & Kosovo public broadcasts (no 404s)",
+      "badge": "LIVE AL",
       "isBuiltIn": true
     },
     {
